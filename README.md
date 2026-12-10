@@ -116,8 +116,8 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
+<img width="1376" height="608" alt="WhatsApp Image 2026-11-24 at 4 10 01 PM" src="https://github.com/user-attachments/assets/006d6c86-c762-40e2-bd7e-6e2fbf4ca29f" />
 
-<img width="1376" height="768" alt="WhatsApp Image 2026-11-24 at 4 10 01 PM" src="https://github.com/user-attachments/assets/a5ec792f-c509-45c7-bd4f-f35faac02ce6" />
 
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
